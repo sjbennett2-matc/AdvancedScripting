@@ -1,0 +1,7 @@
+Before waiting: Instance is pending
+After waiting: Instance is running
+Public IP Address: 3.94.132.48
+Initial Tags: None
+Updated Tags: [{'Key': 'Name', 'Value': 'Scott'}]
+Before terminated: Instance is running
+After terminated: Instance is terminated
