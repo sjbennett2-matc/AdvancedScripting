@@ -1,0 +1,3 @@
+{'InstanceId': 'i-033d8d7645f6cd8d8', 'InstanceType': 't2.micro', 'State': 'stopped', 'PublicIpAddress': 'N/A', 'MonitoringState': 'disabled', 'Name': 'No Name Tag'}
+{'InstanceId': 'i-08385f2b0d58d8859', 'InstanceType': 't2.micro', 'State': 'running', 'PublicIpAddress': '54.242.81.211', 'MonitoringState': 'disabled', 'Name': 'No Name Tag'}
+{'InstanceId': 'i-026799dfae448d7c9', 'InstanceType': 't2.micro', 'State': 'running', 'PublicIpAddress': '52.91.173.173', 'MonitoringState': 'disabled', 'Name': 'No Name Tag'}
