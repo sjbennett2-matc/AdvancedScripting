@@ -1,0 +1,5 @@
+Bucket Name is: sbennett-test-spring26
+  - Bucket is empty
+Bucket Name is: sjbennett2-week2-spring26
+  - Object: error.html
+  - Object: index.html
