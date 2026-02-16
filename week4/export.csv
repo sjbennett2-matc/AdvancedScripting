@@ -1,0 +1,4 @@
+InstanceId,InstanceType,State,PublicIpAddress,MonitoringState,Name
+i-033d8d7645f6cd8d8,t2.micro,stopped,N/A,disabled,No Name Tag
+i-08385f2b0d58d8859,t2.micro,running,54.242.81.211,disabled,No Name Tag
+i-026799dfae448d7c9,t2.micro,running,52.91.173.173,disabled,No Name Tag
