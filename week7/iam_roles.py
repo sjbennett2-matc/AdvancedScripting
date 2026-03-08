@@ -3,7 +3,7 @@ import datetime
 import pytz
 import botocore
 
-# Initialize the IAMclient
+# Initialize the IAM client
 iam = boto3.client('iam')
 
 def AuditIamRoles():
