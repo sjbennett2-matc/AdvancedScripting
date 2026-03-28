@@ -1,0 +1,24 @@
+1. Monitor IAM Root User Activity:
+    Clients: boto3.client('iam') and boto3.client('sns')
+    Function: To verify the user is root.
+    Response:
+        arn: Verify the user is indeed the root user
+        userName: root
+        createDate: If a new access key is created for root, trigger an alarm immediately using SNS
+
+2. Monitor S3 Bucket Public Access:
+    Clients: boto3.client('s3') and boto3.client('sns')
+    Function: Triggered by S3 event or a schedule
+    Response:
+        BlockPublicAcls: Verify is True
+        IgnorePublicAcls: Verify is True
+        BlockPublicPolicy: Verify is True
+        RestrictPublicBuckets: Verify is True, if False, use SNS to alert and/or call put_bucket_public_access_block to enforce
+
+3. Monitor Security Group Port 22 Open to 0.0.0.0/0:
+    Clients: boto3.client('ec2') and boto3.client('sns')
+    Function: Triggered by EC2 event
+    Response:
+        FromPort: Check if it's 22
+        ToPort: Check if it's 22
+        IpRanges: Check if CidrIp contains 0.0.0.0/0, if it does, alert via SNS and/or call revoke_security_group_ingress to revert the change.
