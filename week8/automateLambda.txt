@@ -1,0 +1,8 @@
+1. create_function
+2. [ FunctionName
+     Runtime
+     Role
+     Handler
+     Code
+   ]
+3. ZipFile & Bucket
