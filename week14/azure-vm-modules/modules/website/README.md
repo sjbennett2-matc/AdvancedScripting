@@ -1,0 +1,1 @@
+This Terraform module provisions an Azure Storage Account configured for static website hosting.
